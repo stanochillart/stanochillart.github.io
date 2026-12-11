@@ -89,8 +89,18 @@ a:hover { text-decoration: underline; }
   font-family: system-ui, sans-serif;
   font-size: 0.78rem;
   color: var(--muted);
+  margin: 0 0 0.35rem;
+}
+.gh-stats:empty,
+.gh-family:empty { display: none; }
+.copy .gh-stats,
+.gh-family {
+  font-family: system-ui, sans-serif;
+  font-size: 0.78rem;
+  color: var(--muted);
   margin: 0 0 0.7rem;
 }
+.gh-family { font-size: 0.95rem; }
 .copy .acts { margin: 0; }
 .copy .more {
   display: inline-block;
